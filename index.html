@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>홍길동 | QA 포트폴리오</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#17211b;--sub:#5c6a61;--line:#dfe4dc;--accent:#0d7a4f;--fail:#c2412d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 "Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:20px;align-items:center;padding-block:14px;flex-wrap:wrap}
+nav b{margin-right:auto}
+a{color:inherit} nav a{text-decoration:none;font-size:14px;color:var(--sub)}
+nav a:hover{color:var(--accent)}
+header{padding:96px 0 72px}
+.tag{font:13px ui-monospace,monospace;color:var(--accent)}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.25;letter-spacing:-.03em;margin:14px 0 20px}
+h1 span{color:var(--accent)}
+header p{color:var(--sub);max-width:600px;font-size:18px}
+.btn{display:inline-block;margin:28px 8px 0 0;padding:11px 22px;border-radius:8px;border:1px solid var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:#fff}
+section{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:60px}
+h2{font-size:26px;letter-spacing:-.02em;margin-bottom:28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p,.card li{color:var(--sub);font-size:15px}
+.card ul{padding-left:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.chips i{font-style:normal;font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.scroll{overflow-x:auto}
+table{width:100%;min-width:680px;border-collapse:collapse;background:var(--card);font-size:14px;border:1px solid var(--line)}
+th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line)}
+th{background:#edf0ea}
+.p,.f{font:600 12px ui-monospace,monospace;color:var(--accent)} .f{color:var(--fail)}
+.bug{border-left:4px solid var(--fail);margin-top:20px}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+footer{padding:64px 0;border-top:1px solid var(--line)}
+footer p{color:var(--sub)}
+.tabs{display:flex;gap:6px;margin-bottom:20px;background:#e9ece6;padding:5px;border-radius:10px;width:fit-content}
+.tabs button{border:0;background:none;padding:9px 20px;border-radius:7px;font:600 15px inherit;font-family:inherit;color:var(--sub);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+[hidden]{display:none!important}
+button.card{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,transform .2s;display:block}
+button.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+button.card strong{display:block;font-size:17px;margin-bottom:6px}
+button.card .d{display:block;color:var(--sub);font-size:15px}
+.more{display:block;margin-top:16px;font-size:13px;font-weight:600;color:var(--accent)}
+dialog{width:min(900px,calc(100% - 32px));max-height:88vh;margin:auto;padding:26px;border:0;border-radius:16px;color:var(--ink);background:var(--bg)}
+dialog::backdrop{background:#0008}
+dialog h3{font-size:21px;margin-bottom:18px;line-height:1.4}
+dialog h4{margin:24px 0 10px}
+.x{float:right;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;cursor:pointer;margin-left:12px}
+.ph{display:grid;place-items:center;min-height:200px;border:1px dashed #aab4a7;border-radius:12px;color:var(--sub);background:var(--card);font-size:14px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>홍길동 · QA</b><a href="#about">소개</a><a href="#skills">역량</a><a href="#projects">프로젝트</a><a href="#contact">연락처</a></div></nav>
+
+<header class="wrap">
+  <div class="tag">WEB DESIGNER → QA TESTER</div>
+  <h1>화면을 만들어 봤기에,<br><span>깨지는 지점</span>을 압니다.</h1>
+  <p>웹디자인 경험을 바탕으로 사용자의 눈으로 결함을 찾고, 개발자가 바로 고칠 수 있게 기록하는 QA 테스터 홍길동입니다.</p>
+  <a class="btn main" href="#projects">프로젝트 보기</a><a class="btn" href="#contact">연락하기</a>
+</header>
+
+<main class="wrap">
+<section id="about"><h2>디자인 경험이 QA가 되는 방식</h2>
+  <div class="grid">
+    <div class="card"><h3>디테일 감각 → UI 검증</h3><p>정렬, 간격, 상태 변화, 반응형 깨짐을 빠르게 발견합니다.</p></div>
+    <div class="card"><h3>사용자 흐름 설계 → 시나리오 작성</h3><p>정상 경로뿐 아니라 이탈, 오입력, 예외 상황을 테스트 케이스로 만듭니다.</p></div>
+    <div class="card"><h3>개발 협업 → 버그 커뮤니케이션</h3><p>재현 절차와 근거를 정리해 되묻는 시간을 줄이는 리포트를 씁니다.</p></div>
+  </div>
+</section>
+
+<section id="skills"><h2>역량</h2>
+  <div class="grid">
+    <div class="card"><h3>테스트</h3><ul><li>테스트 케이스 설계</li><li>기능 · UI/UX 테스트</li><li>크로스 브라우징 · 반응형</li><li>탐색적 테스트</li></ul></div>
+    <div class="card"><h3>도구</h3><ul><li>Chrome DevTools</li><li>Figma</li><li>Jira (학습 중)</li><li>Postman (학습 중)</li></ul></div>
+    <div class="card"><h3>기반 지식</h3><ul><li>HTML / CSS</li><li>웹 접근성</li><li>디자인 시스템</li><li>Git / GitHub</li></ul></div>
+  </div>
+</section>
+
+<section id="projects"><h2>프로젝트</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="p-qa">QA 프로젝트 <small>NOW</small></button>
+    <button role="tab" aria-selected="false" data-tab="p-de">디자인 프로젝트 <small>BEFORE</small></button>
+  </div>
+  <div class="grid" id="p-qa" role="tabpanel"><button class="card" data-open="qa1"><strong>01. [커머스 사이트] 결제 흐름 테스트</strong><span class="d">장바구니 ~ 주문 완료 · TC 00건, 결함 00건</span><span class="chips"><i>기능 테스트</i><i>시나리오</i></span><span class="more">자세히 보기 →</span></button><button class="card" data-open="qa2"><strong>02. [모바일 웹] 반응형 점검</strong><span class="d">페이지 00개, 기기 00종 · 결함 00건</span><span class="chips"><i>UI</i><i>크로스 브라우징</i></span><span class="more">자세히 보기 →</span></button><button class="card" data-open="qa3"><strong>03. [본인 디자인 작업물] 재검수</strong><span class="d">과거 작업물을 QA 관점으로 점검</span><span class="chips"><i>UX</i><i>접근성</i></span><span class="more">자세히 보기 →</span></button></div>
+  <div class="grid" id="p-de" role="tabpanel" hidden><button class="card" data-open="de1"><strong>01. [브랜드 웹사이트] 리뉴얼</strong><span class="d">기여도 00% · 2000.00</span><span class="chips"><i>웹디자인</i><i>Figma</i></span><span class="more">자세히 보기 →</span></button><button class="card" data-open="de2"><strong>02. [커머스] 상세페이지 개선</strong><span class="d">기여도 00% · 2000.00</span><span class="chips"><i>UI/UX</i><i>Photoshop</i></span><span class="more">자세히 보기 →</span></button><button class="card" data-open="de3"><strong>03. [이벤트] 반응형 랜딩페이지</strong><span class="d">기여도 00% · 2000.00</span><span class="chips"><i>반응형</i><i>퍼블리싱</i></span><span class="more">자세히 보기 →</span></button></div>
+</section>
+</main>
+<dialog id="qa1"><button class="x" data-close>닫기 ✕</button><h3>01. [커머스 사이트] 결제 흐름 테스트</h3><h4>테스트 케이스</h4><div class="scroll"><table><thead><tr><th>ID</th><th>시나리오</th><th>절차</th><th>기대 결과</th><th>결과</th></tr></thead><tbody><tr><td>TC-001</td><td>정상 결제</td><td>상품 담고 카드 결제</td><td>주문 완료 페이지 이동</td><td class="p">PASS</td></tr><tr><td>TC-002</td><td>재고 초과</td><td>재고보다 많은 수량 입력</td><td>안내 메시지 노출</td><td class="p">PASS</td></tr><tr><td>TC-003</td><td>중복 제출</td><td>결제 버튼 연속 클릭</td><td>요청 1회만 전송</td><td class="f">FAIL</td></tr></tbody></table></div><h4>버그 리포트</h4><div class="card bug" style="margin:0"><h3 style="font-size:16px;margin-bottom:8px">BUG-001 · 결제 버튼 연타 시 요청 중복 전송</h3><p><b>환경</b> Windows 11, Chrome<br><b>심각도</b> Critical<br><b>재현 절차</b> 1) 결제 페이지 진입 2) 버튼 3회 클릭 3) Network 확인<br><b>기대</b> 요청 1회<br><b>실제</b> 요청 3회<br><b>제안</b> 요청 중 버튼 비활성화</p></div><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+<dialog id="qa2"><button class="x" data-close>닫기 ✕</button><h3>02. [모바일 웹] 반응형 점검</h3><h4>테스트 케이스</h4><div class="scroll"><table><thead><tr><th>ID</th><th>시나리오</th><th>절차</th><th>기대 결과</th><th>결과</th></tr></thead><tbody><tr><td>TC-001</td><td>모바일 메뉴</td><td>375px에서 메뉴 열기</td><td>전체 메뉴 노출</td><td class="p">PASS</td></tr><tr><td>TC-002</td><td>긴 상품명</td><td>40자 상품명 확인</td><td>말줄임 처리</td><td class="f">FAIL</td></tr><tr><td>TC-003</td><td>가로 모드</td><td>기기 회전</td><td>레이아웃 유지</td><td class="p">PASS</td></tr></tbody></table></div><h4>버그 리포트</h4><div class="card bug" style="margin:0"><h3 style="font-size:16px;margin-bottom:8px">BUG-002 · 긴 상품명이 카드 밖으로 넘침</h3><p><b>환경</b> iPhone 15, Safari<br><b>심각도</b> Minor<br><b>재현 절차</b> 1) 상품 목록 진입 2) 40자 상품명 확인<br><b>기대</b> 2줄 말줄임<br><b>실제</b> 가격 영역 침범<br><b>제안</b> line-clamp 적용</p></div><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+<dialog id="qa3"><button class="x" data-close>닫기 ✕</button><h3>03. [본인 디자인 작업물] 재검수</h3><h4>테스트 케이스</h4><div class="scroll"><table><thead><tr><th>ID</th><th>시나리오</th><th>절차</th><th>기대 결과</th><th>결과</th></tr></thead><tbody><tr><td>TC-001</td><td>키보드 탐색</td><td>Tab으로 이동</td><td>포커스 표시</td><td class="f">FAIL</td></tr><tr><td>TC-002</td><td>명도 대비</td><td>본문 대비 측정</td><td>4.5:1 이상</td><td class="p">PASS</td></tr><tr><td>TC-003</td><td>이미지 대체 텍스트</td><td>alt 확인</td><td>의미 있는 설명</td><td class="f">FAIL</td></tr></tbody></table></div><h4>버그 리포트</h4><div class="card bug" style="margin:0"><h3 style="font-size:16px;margin-bottom:8px">BUG-003 · 키보드 포커스가 보이지 않음</h3><p><b>환경</b> macOS, Chrome<br><b>심각도</b> Major<br><b>재현 절차</b> 1) 메인 진입 2) Tab 키 입력<br><b>기대</b> 포커스 링 노출<br><b>실제</b> 현재 위치 확인 불가<br><b>제안</b> :focus-visible 스타일 추가</p></div><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+<dialog id="de1"><button class="x" data-close>닫기 ✕</button><h3>01. [브랜드 웹사이트] 리뉴얼</h3><div class="ph">작업 이미지 자리</div><h4>과제</h4><p>해결하려던 문제를 적어주세요.</p><h4>내 역할</h4><p>담당 범위와 결과를 적어주세요.</p><h4>QA로 이어지는 경험</h4><p>디자인 시스템 → 컴포넌트 상태별 검증</p><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+<dialog id="de2"><button class="x" data-close>닫기 ✕</button><h3>02. [커머스] 상세페이지 개선</h3><div class="ph">작업 이미지 자리</div><h4>과제</h4><p>해결하려던 문제를 적어주세요.</p><h4>내 역할</h4><p>담당 범위와 결과를 적어주세요.</p><h4>QA로 이어지는 경험</h4><p>구매 동선 설계 → 결제 시나리오 테스트</p><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+<dialog id="de3"><button class="x" data-close>닫기 ✕</button><h3>03. [이벤트] 반응형 랜딩페이지</h3><div class="ph">작업 이미지 자리</div><h4>과제</h4><p>해결하려던 문제를 적어주세요.</p><h4>내 역할</h4><p>담당 범위와 결과를 적어주세요.</p><h4>QA로 이어지는 경험</h4><p>브레이크포인트 설계 → 기기별 깨짐 점검</p><p class="note">* 예시 내용입니다. 본인 작업으로 교체하세요.</p></dialog>
+
+
+<footer id="contact"><div class="wrap"><h2>함께 품질을 만들고 싶습니다</h2>
+  <p>Email: <a href="mailto:your@email.com">your@email.com</a><br>GitHub: <a href="https://github.com/your-id">github.com/your-id</a></p></div></footer>
+<script>
+document.querySelectorAll('[data-tab]').forEach(t=>t.onclick=()=>document.querySelectorAll('[data-tab]').forEach(o=>{o.setAttribute('aria-selected',o===t);document.getElementById(o.dataset.tab).hidden=o!==t}));
+document.querySelectorAll('[data-open]').forEach(c=>c.onclick=()=>document.getElementById(c.dataset.open).showModal());
+document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{if(e.target.closest('[data-close]'))return d.close();const r=d.getBoundingClientRect();if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close()});
+</script>
+</body>
+</html>
